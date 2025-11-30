@@ -1,0 +1,95 @@
+body{
+     background-color: rgb(0, 0, 0);
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+.calculator {
+  background-color: rgb(0, 0, 0);
+  padding: 20px;
+  border-radius: 10px;
+  width: 320px;
+  z-index: 1;
+  /* border: white solid 2px; */
+}
+
+.display {
+  width: calc(100% - 20px);
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 24px;
+  border: none;
+  background-color: transparent;
+  color: white;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 20px;
+  border: none;
+  background-color: #535050b1;
+  color: white;
+  /* font-size: 20px; */
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+.operators{
+  background-color: rgb(255, 187, 0);
+  font-weight: bold;
+}
+.func{
+  background-color: #909090;
+  font-weight: bold;
+}
+
+span{
+   background-color:rgba(167, 160, 159, 0.251);
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    border-bottom-left-radius: 40%;
+    border-bottom-right-radius: 40%;
+    pointer-events:none;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-size: cover;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: animate 20s linear;
+}
+
+@keyframes animate {
+    0%{
+        transform: translate(-50%, -50%);
+        opacity: 1;
+        /* filter: hue-rotate(0); */
+    }
+    100%{
+        transform: translate(-50%, -5000%);
+        opacity: 1;
+        /* filter: hue-rotate(720deg); */
+    }
+    
+}
